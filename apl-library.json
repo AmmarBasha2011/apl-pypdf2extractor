@@ -1,20 +1,20 @@
 {
-  "name": "pypdf2extractor",
-  "package": "pypdf2extractor",
-  "version": "1.0.0",
-  "title": "مكتبة pypdf2extractor — مكتبة pypdf2extractor للغة APL للغة APL",
-  "description": "مكتبة pypdf2extractor للغة APL. كلمات عربية للغة APL تلف حزمة pypdf2extractor.",
-  "entry": "pypdf2extractor_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pypdf2extractor"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pypdf2extractor"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pypdf2extractor"
+ "name": "pypdf2extractor",
+ "package": "pypdf2extractor",
+ "version": "1.0.0",
+ "title": "مكتبة pypdf2extractor للغة APL",
+ "description": "مكتبة pypdf2extractor للغة APL. كلمات عربية للغة APL تلف حزمة pypdf2extractor.",
+ "entry": "pypdf2extractor_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pypdf2extractor"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pypdf2extractor"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pypdf2extractor"
 }
