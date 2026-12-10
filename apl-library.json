@@ -3,7 +3,7 @@
  "package": "pypdf2extractor",
  "version": "1.0.0",
  "title": "مكتبة pypdf2extractor للغة APL",
- "description": "مكتبة pypdf2extractor للغة APL. كلمات عربية للغة APL تلف حزمة pypdf2extractor.",
+ "description": "استخراج النصوص والجداول من PDF بأسماء عربية: الصفحات والكشف.",
  "entry": "pypdf2extractor_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
