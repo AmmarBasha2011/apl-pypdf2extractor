@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pypdf2extractor للغة APL
 
 مكتبة pypdf2extractor للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pypdf2extractor`.
